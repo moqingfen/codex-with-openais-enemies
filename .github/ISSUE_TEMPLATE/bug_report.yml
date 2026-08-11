@@ -1,0 +1,70 @@
+name: Bug report
+description: Report a reproducible problem without sharing credentials or private task data.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Remove API keys, authorization headers, personal paths, prompts, attachments, and private task content before submitting.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: "12.0 (13)"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac model
+      placeholder: "macOS 15.x, Apple silicon"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Execution mode
+      options:
+        - One-shot task
+        - In-app multi-turn chat
+        - Settings or model management
+        - Plugin or Skill discovery
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: provider
+    attributes:
+      label: Provider type and model ID
+      description: Do not include the API key or authorization headers.
+      placeholder: "Responses-compatible gateway, vendor/model-id"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior and sanitized error
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: I removed API keys, authorization headers, personal paths, prompts, attachments, and private task content.
+          required: true
