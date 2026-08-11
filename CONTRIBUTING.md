@@ -21,3 +21,5 @@ For sensitive vulnerabilities, use the process in `SECURITY.md` rather than a pu
 - Update English and Chinese documentation when changing user-visible behavior.
 
 No external dependency should be added without explaining why it is needed and how it affects privacy, security, and the standalone build.
+
+By submitting a contribution, you agree that it may be distributed under the repository's [MIT License](LICENSE).
