@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest a focused improvement to the companion app.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or workflow gap
+      description: Describe the user problem before proposing the implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed experience
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: checkboxes
+    id: isolation
+    attributes:
+      label: Isolation expectations
+      options:
+        - label: The proposal can preserve official Codex configuration, tasks, chats, and `CODEX_HOME`.
+          required: true
