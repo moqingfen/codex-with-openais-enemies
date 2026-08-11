@@ -12,6 +12,7 @@
     <a href="https://github.com/moqingfen/codex-with-openais-enemies/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/moqingfen/codex-with-openais-enemies?display_name=tag&style=flat-square"></a>
     <img alt="macOS 13+" src="https://img.shields.io/badge/macOS-13%2B-111111?style=flat-square&logo=apple">
     <img alt="SwiftUI" src="https://img.shields.io/badge/UI-SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white">
+    <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/github/license/moqingfen/codex-with-openais-enemies?style=flat-square"></a>
     <a href="https://github.com/moqingfen/codex-with-openais-enemies/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/moqingfen/codex-with-openais-enemies?style=flat-square"></a>
   </p>
 
@@ -132,6 +133,7 @@ scripts/build.sh         Reproducible local app build
 scripts/test.sh          Core behavior and isolation checks
 SECURITY.md              Credential handling and security reporting
 CHANGELOG.md             Release history
+LICENSE                  MIT License
 ```
 
 ## Roadmap
@@ -145,6 +147,10 @@ CHANGELOG.md             Release history
 ## Contributing
 
 Bug reports, compatibility notes, documentation improvements, and focused pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first and remove credentials, personal paths, prompts, and task content from diagnostic material.
+
+## License
+
+Released under the [MIT License](LICENSE). Copyright © 2026 moqingfen.
 
 ## Like the idea?
 

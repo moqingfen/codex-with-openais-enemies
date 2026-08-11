@@ -12,6 +12,7 @@
     <a href="https://github.com/moqingfen/codex-with-openais-enemies/releases/latest"><img alt="最新版本" src="https://img.shields.io/github/v/release/moqingfen/codex-with-openais-enemies?display_name=tag&style=flat-square"></a>
     <img alt="macOS 13+" src="https://img.shields.io/badge/macOS-13%2B-111111?style=flat-square&logo=apple">
     <img alt="SwiftUI" src="https://img.shields.io/badge/UI-SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white">
+    <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/github/license/moqingfen/codex-with-openais-enemies?style=flat-square"></a>
     <a href="https://github.com/moqingfen/codex-with-openais-enemies/stargazers"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/moqingfen/codex-with-openais-enemies?style=flat-square"></a>
   </p>
 
@@ -132,6 +133,7 @@ scripts/build.sh         可复现的本地构建脚本
 scripts/test.sh          核心行为与隔离测试
 SECURITY.md              凭据处理和安全报告说明
 CHANGELOG.md             版本记录
+LICENSE                  MIT 许可证
 ```
 
 ## Roadmap
@@ -145,6 +147,10 @@ CHANGELOG.md             版本记录
 ## 参与贡献
 
 欢迎提交 Bug、渠道兼容性信息、文档改进和范围清晰的 Pull Request。请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md)，并从诊断材料中移除凭据、个人路径、Prompt 和任务内容。
+
+## 许可证
+
+本项目采用 [MIT License](LICENSE) 发布。Copyright © 2026 moqingfen。
 
 ## 如果这个项目对你有帮助
 
